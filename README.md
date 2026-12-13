@@ -29,6 +29,7 @@
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
 ## Sliding Window
 |  |
@@ -55,4 +56,12 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0070-climbing-stairs) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
