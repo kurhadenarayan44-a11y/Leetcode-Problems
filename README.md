@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0024-swap-nodes-in-pairs) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Recursion
 |  |
 | ------- |
