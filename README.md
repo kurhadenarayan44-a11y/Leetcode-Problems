@@ -20,6 +20,7 @@
 | [0058-length-of-last-word](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0058-length-of-last-word) |
 | [0771-jewels-and-stones](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0771-jewels-and-stones) |
 | [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
+| [1844-replace-all-digits-with-characters](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 ## Database
 |  |
 | ------- |
