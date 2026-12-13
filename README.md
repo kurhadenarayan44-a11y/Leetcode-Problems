@@ -13,11 +13,13 @@
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0771-jewels-and-stones) |
+| [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
 ## String
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0058-length-of-last-word) |
 | [0771-jewels-and-stones](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0771-jewels-and-stones) |
+| [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
 ## Database
 |  |
 | ------- |
@@ -30,4 +32,13 @@
 |  |
 | ------- |
 | [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
+| [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
+## Divide and Conquer
+|  |
+| ------- |
+| [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
 <!---LeetCode Topics End-->
