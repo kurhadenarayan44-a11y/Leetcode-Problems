@@ -42,4 +42,16 @@
 |  |
 | ------- |
 | [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0070-climbing-stairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
