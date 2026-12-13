@@ -22,4 +22,12 @@
 |  |
 | ------- |
 | [3601-find-drivers-with-improved-fuel-efficiency](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/3601-find-drivers-with-improved-fuel-efficiency) |
+## Array
+|  |
+| ------- |
+| [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
+## Sliding Window
+|  |
+| ------- |
+| [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
 <!---LeetCode Topics End-->
