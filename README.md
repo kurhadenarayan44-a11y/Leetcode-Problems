@@ -31,6 +31,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
+| [1992-find-all-groups-of-farmland](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Sliding Window
 |  |
 | ------- |
@@ -64,4 +65,16 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
