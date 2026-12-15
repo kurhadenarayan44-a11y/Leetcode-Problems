@@ -14,6 +14,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
 | [0771-jewels-and-stones](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0771-jewels-and-stones) |
 | [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
 ## String
@@ -31,6 +32,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
+| [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
 | [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
 | [1992-find-all-groups-of-farmland](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Sliding Window
@@ -56,6 +58,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0509-fibonacci-number) |
+| [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
 ## Memoization
 |  |
 | ------- |
