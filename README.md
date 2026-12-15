@@ -20,6 +20,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0058-length-of-last-word](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0058-length-of-last-word) |
 | [0771-jewels-and-stones](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0771-jewels-and-stones) |
 | [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
@@ -56,6 +57,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
@@ -67,6 +69,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
@@ -84,4 +87,8 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
