@@ -17,6 +17,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
 | [0771-jewels-and-stones](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0771-jewels-and-stones) |
+| [0811-subdomain-visit-count](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0811-subdomain-visit-count) |
 | [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
 ## String
 |  |
@@ -24,6 +25,7 @@
 | [0005-longest-palindromic-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0058-length-of-last-word](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0058-length-of-last-word) |
 | [0771-jewels-and-stones](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0771-jewels-and-stones) |
+| [0811-subdomain-visit-count](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0811-subdomain-visit-count) |
 | [1763-longest-nice-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
 | [1844-replace-all-digits-with-characters](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 ## Database
@@ -40,6 +42,7 @@
 | [0636-exclusive-time-of-functions](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
+| [0811-subdomain-visit-count](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0811-subdomain-visit-count) |
 | [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
@@ -123,4 +126,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
+## Counting
+|  |
+| ------- |
+| [0811-subdomain-visit-count](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0811-subdomain-visit-count) |
 <!---LeetCode Topics End-->
