@@ -36,6 +36,7 @@
 | [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0636-exclusive-time-of-functions](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0636-exclusive-time-of-functions) |
 | [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
 | [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0636-exclusive-time-of-functions](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0636-exclusive-time-of-functions) |
 | [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 ## Simulation
 |  |
