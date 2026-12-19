@@ -36,6 +36,7 @@
 | [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
+| [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [1652-defuse-the-bomb](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1652-defuse-the-bomb) |
 | [1992-find-all-groups-of-farmland](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Sliding Window
@@ -93,4 +94,12 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
+## Stack
+|  |
+| ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
+## Simulation
+|  |
+| ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 <!---LeetCode Topics End-->
