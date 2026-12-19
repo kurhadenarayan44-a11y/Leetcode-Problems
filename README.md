@@ -34,6 +34,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0740-delete-and-earn](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0740-delete-and-earn) |
 | [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0509-fibonacci-number](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -97,6 +99,7 @@
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/kurhadenarayan44-a11y/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 ## Simulation
 |  |
